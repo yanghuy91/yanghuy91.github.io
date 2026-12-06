@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.chamkhoanh.app",
+      "sha256_cert_fingerprints": [
+        "D2:DD:FF:87:DA:50:B8:A7:9D:E1:A2:65:4C:17:44:16:A5:90:0D:E1:5F:C2:69:84:76:0C:0A:80:4F:9D:16:1C"
+      ]
+    }
+  }
+]
